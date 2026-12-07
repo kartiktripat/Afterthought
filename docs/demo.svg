@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Illustration: hold fn, say 'Change the app, scratch that, make a logo', and 'Make a logo' is typed">
+<style>
+.bar{fill:#ff453a;transform-box:fill-box;transform-origin:center;animation:b .35s ease-in-out infinite alternate both}
+@keyframes b{from{transform:scaleY(.3)}to{transform:scaleY(1)}}
+.say,.typed,.listen,.idle{animation-duration:8s;animation-iteration-count:infinite;animation-timing-function:linear}
+.say,.listen{animation-name:on} .typed{animation-name:after} .idle{animation-name:idle}
+@keyframes on{0%,8%{opacity:0}12%,55%{opacity:1}60%,100%{opacity:0}}
+@keyframes after{0%,60%{opacity:0}64%,96%{opacity:1}100%{opacity:0}}
+@keyframes idle{0%,8%{opacity:1}12%,55%{opacity:0}60%,100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.bar,.say,.typed,.listen,.idle{animation:none}.idle{opacity:0}}
+</style>
+<rect width="760" height="360" rx="16" fill="#1c1c1e"/>
+<path d="M0 16A16 16 0 0 1 16 0H744A16 16 0 0 1 760 16V34H0Z" fill="#000" opacity=".35"/>
+<g class="idle" color="#fff" transform="translate(640 6)"><rect x="1.5" y="4.5" width="19" height="13" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.6"/><g transform="translate(7.06 14.10) scale(0.00397 -0.00397)" fill="currentColor"><path transform="translate(0 0)" d="M750 1118H516V1194C516 1272 550 1318 641 1318C680 1318 716 1310 741 1303L795 1529C758 1540 674 1560 580 1560C373 1560 217 1442 217 1204V1118H20V889H217V0H516V889H750Z"/><path transform="translate(815 0)" d="M428 647C428 795 517 881 645 881C771 881 847 798 847 659V0H1147V711C1147 973 995 1132 763 1132C591 1132 478 1043 415 887L411 1118H128V0H428Z"/></g></g>
+<g class="listen" color="#ff453a" transform="translate(640 6)"><rect x="1.5" y="4.5" width="19" height="13" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.6"/><g transform="translate(7.06 14.10) scale(0.00397 -0.00397)" fill="currentColor"><path transform="translate(0 0)" d="M750 1118H516V1194C516 1272 550 1318 641 1318C680 1318 716 1310 741 1303L795 1529C758 1540 674 1560 580 1560C373 1560 217 1442 217 1204V1118H20V889H217V0H516V889H750Z"/><path transform="translate(815 0)" d="M428 647C428 795 517 881 645 881C771 881 847 798 847 659V0H1147V711C1147 973 995 1132 763 1132C591 1132 478 1043 415 887L411 1118H128V0H428Z"/></g></g>
+<text x="740" y="22" fill="#fff" font-size="13" text-anchor="end">9:41</text>
+<rect x="130" y="70" width="500" height="150" rx="12" fill="#fff"/>
+<circle cx="150" cy="88" r="5" fill="#ff5f57"/><circle cx="167" cy="88" r="5" fill="#febc2e"/><circle cx="184" cy="88" r="5" fill="#28c840"/>
+<rect x="154" y="130" width="452" height="52" rx="8" fill="#f2f2f7" stroke="#007aff" stroke-width="2"/>
+<rect x="170" y="144" width="2" height="24" fill="#007aff" class="say"/>
+<text class="typed" x="170" y="163" font-size="20" fill="#1d1d1f">Make a logo</text>
+<g class="say"><text x="380" y="260" fill="#fff" font-size="18" text-anchor="middle">“<tspan fill="#ff8a80" text-decoration="line-through">Change the app, scratch that,</tspan> make a logo”</text></g>
+<g class="listen" transform="translate(332 292) scale(1.5)"><rect width="64" height="28" rx="14" fill="#000" opacity=".8"/><rect class="bar" style="animation-delay:0.00s" x="18.5" y="7" width="3" height="14" rx="1.5"/><rect class="bar" style="animation-delay:0.07s" x="24.5" y="7" width="3" height="14" rx="1.5"/><rect class="bar" style="animation-delay:0.14s" x="30.5" y="7" width="3" height="14" rx="1.5"/><rect class="bar" style="animation-delay:0.21s" x="36.5" y="7" width="3" height="14" rx="1.5"/><rect class="bar" style="animation-delay:0.28s" x="42.5" y="7" width="3" height="14" rx="1.5"/></g>
+</svg>

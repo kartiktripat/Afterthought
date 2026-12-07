@@ -1,8 +1,55 @@
+<div align="center">
+
+<img src="Assets/afterthought-icon.svg" width="128" alt="Afterthought icon: an fn keycap">
+
 # Afterthought
 
-A small macOS menu bar app for dictation. Hold fn (Globe), speak, let go. What you said is typed into the text field that has focus.
+Hold-to-talk dictation for the macOS menu bar.
 
-The menu bar icon turns red while it listens, and a small pill appears at the bottom of the screen.
+![macOS 13+](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)
+![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+
+<img src="docs/demo.svg" width="760" alt="Illustration: while fn is held, the menu bar icon turns red and a pill appears at the bottom of the screen. 'Change the app, scratch that, make a logo' is typed as 'Make a logo'.">
+
+<sub>Illustration, not a screen recording.</sub>
+
+</div>
+
+Hold fn (Globe), speak, let go. What you said is typed into the text field that has focus.
+
+## Features
+
+- Say "scratch that", "never mind" or "no wait" to drop what you said before it.
+- Optional cleanup with Apple's on-device model on macOS 26 with Apple Intelligence.
+- The menu bar icon turns red and a small pill appears at the bottom of the screen while it listens.
+- A quick tap of fn does nothing. fn plus another key cancels dictation.
+- Dictated text is not written to disk or logs. See [Privacy](#privacy).
+
+## Requirements
+
+- macOS 13 or later.
+- AI cleanup needs macOS 26 with Apple Intelligence. Without it you get the transcript as heard, with only the phrase rules above applied.
+- To build: Xcode or the Command Line Tools with Swift 5.9 or later. Build with the macOS 26 SDK or later, or AI cleanup is left out.
+
+## Install
+
+**1. Build and install**
+
+```bash
+git clone https://github.com/kartiktripat/Afterthought.git
+cd Afterthought
+bash build.sh
+open /Applications/Afterthought.app
+```
+
+`build.sh` builds the app, quits a running copy and installs it to /Applications, replacing any older one.
+
+**2. Allow Microphone and Speech Recognition** when asked.
+
+**3. Add Accessibility access.** In System Settings > Privacy & Security > Accessibility, add /Applications/Afterthought.app. Then quit it from the menu bar and open it again.
+
+**4. Free up the fn key.** Set System Settings > Keyboard > "Press globe key to" to **Do Nothing**. Otherwise fn also opens emoji or dictation.
 
 ## Taking words back
 
@@ -13,27 +60,6 @@ These phrases remove what you said before them: "scratch that", "never mind" (or
 - This always applies, even when you mean the words literally.
 
 If Apple's on-device model is available, it then removes filler words, handles other self-corrections and fixes punctuation. If its output adds too many new words or cuts too much, it is ignored.
-
-## Requirements
-
-- macOS 13 or later.
-- AI cleanup needs macOS 26 with Apple Intelligence. Without it you get the transcript as heard, with only the phrase rules above applied.
-- To build: Xcode or the Command Line Tools with Swift 5.9 or later. Build with the macOS 26 SDK or later, or AI cleanup is left out.
-
-## Build and install
-
-```
-bash build.sh
-open /Applications/Afterthought.app
-```
-
-`build.sh` builds the app, quits a running copy and installs it to /Applications, replacing any older one.
-
-## Permissions
-
-1. Allow Microphone and Speech Recognition when asked.
-2. In System Settings > Privacy & Security > Accessibility, add /Applications/Afterthought.app. Then quit it from the menu bar and open it again.
-3. Set System Settings > Keyboard > "Press globe key to" to **Do Nothing**. Otherwise fn also opens emoji or dictation.
 
 ## Signing
 
