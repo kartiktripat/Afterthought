@@ -1,0 +1,6 @@
+.build/
+*.app/
+debug.log
+*.log
+.DS_Store
+graphify-out/

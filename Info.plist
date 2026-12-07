@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>io.github.kartiktripat.afterthought</string>
+    <key>CFBundleName</key><string>Afterthought</string>
+    <key>CFBundleExecutable</key><string>Afterthought</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1</string>
+    <key>LSMinimumSystemVersion</key><string>13.0</string>
+    <key>CFBundleIconFile</key><string>Afterthought</string>
+    <key>LSUIElement</key><true/>
+    <key>NSMicrophoneUsageDescription</key><string>Afterthought listens while you hold fn so it can type what you say.</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>Afterthought turns your speech into text, on this Mac when your language supports it.</string>
+</dict>
+</plist>
